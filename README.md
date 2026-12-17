@@ -24,7 +24,7 @@ on your Memory Stick. It runs natively on macOS with no Wine.
 | Python **3.14** | Required: the runner's preprocessor ships CPython 3.14 bytecode. [python.org](https://www.python.org/downloads/macos/) |
 | Undertale | Steam, v1.08 |
 | The runner archive | v1.0.0 from the [Game Jolt page](https://gamejolt.com/games/undertale_psp/1069252). **Downloaded automatically** on first build; or keep `undertalepsp.zip` in Downloads, put it in `port/`, or pass `--port`. Set `UT2PSP_NO_DOWNLOAD=1` to disable the download. |
-| A PSP-3000 | Running ARK-4 (tested on ARK-4 6.61), about 175 MB free on the Memory Stick |
+| A PSP-3000 | Running ARK (tested on firmware 6.61 with the **ARK-5 cIPL**, a development build; the stable ARK-4 release should work without issue), about 175 MB free on the Memory Stick |
 
 ## Quick start
 

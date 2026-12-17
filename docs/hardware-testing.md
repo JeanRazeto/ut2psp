@@ -1,7 +1,7 @@
 # Hardware notes
 
-Everything below was observed on one **PSP-3000** running **ARK-4 6.61 cIPL**. Other models and
-firmware are untested. There are no frame-rate or performance measurements from hardware.
+Everything below was observed on one **PSP-3000** running firmware **6.61 with the ARK-5 cIPL**, a development build rather than a stable release. The stable ARK-4 release should work without issue.
+Other PSP models and firmware are untested. There are no frame-rate or performance measurements from hardware.
 
 ## Extra memory is required
 

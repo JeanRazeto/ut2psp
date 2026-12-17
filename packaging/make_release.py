@@ -131,7 +131,7 @@ def main(argv=None):
                     launcher_sha256=sha(ROOT / "packaging/Start.command"), selftest=args.selftest,
                     package_layout="Python 3.14 source with bundled media helpers",
                     upstream_port_sha256=PORT_SHA256,
-                    tested_on="PSP-3000, ARK-4 with Use Extra Memory set to Force MAX",
+                    tested_on="PSP-3000, firmware 6.61 with the ARK-5 cIPL (development build), Use Extra Memory set to Force MAX",
                     unverified=["physical PSP performance", "all routes", "Apple Silicon", "Windows", "Linux"])
     mt = json.dumps(manifest, indent=2) + "\n"
     texts = {mac_prefix + "/" + n: (ROOT / src).read_text() for n, src in DOC_FILES.items()}
