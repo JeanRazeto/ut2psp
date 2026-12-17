@@ -1,0 +1,30 @@
+# Environments and tooling
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+
+# Build output
+build/
+dist/
+dist-linux/
+release/
+out/
+*.spec
+*.log
+*.part
+
+# Inputs supplied by the player or release builder (see CONTRIBUTING.md)
+port/
+media/
+
+# Never commit game data, converted assets or third-party binaries
+*.exe
+*.PBP
+*.BIN
+*.win
+*.ios
+*.zip
+*.iso
+*.elf

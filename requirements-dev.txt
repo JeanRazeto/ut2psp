@@ -1,0 +1,4 @@
+-r requirements.txt
+# Optional tools: emulator checks in tools/emu/ and packaging.
+unicorn
+pyinstaller

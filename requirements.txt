@@ -1,0 +1,4 @@
+# Pinned to the versions bundled in the original preprocessor so that output matches it exactly.
+numpy==2.4.4
+Pillow==12.2.0
+soundfile==0.13.1

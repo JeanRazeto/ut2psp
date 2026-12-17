@@ -1,0 +1,30 @@
+UT2PSP third-party components
+=============================
+
+UT2PSP's own code is MIT licensed (see LICENSE). That licence does not cover Undertale, the PSP
+runner, or any component listed here.
+
+Installed from PyPI on first run (not bundled; their licence texts ship in the installed
+packages' .dist-info folders):
+  Python               Python Software Foundation License  https://docs.python.org/3/license.html
+  NumPy                BSD-3-Clause
+  Pillow               HPND
+  SoundFile            BSD-3-Clause          https://github.com/bastibe/python-soundfile
+  libsndfile           LGPL-2.1-or-later, shipped inside the SoundFile wheel
+                       https://github.com/libsndfile/libsndfile
+  cffi, pycparser      MIT, BSD-3-Clause
+
+Bundled in the Intel Mac download (media/bin), used only to build the XMB preview:
+  FFmpeg 9.0.2 built with x264   GPL-2.0-or-later   https://ffmpeg.org  https://www.videolan.org/developers/x264.html
+  atracdenc 0.2.3                LGPL-2.1            https://github.com/dcherednik/atracdenc
+atracdenc links the libsndfile that SoundFile installs, so it can be used with a replaced,
+ABI-compatible libsndfile. Licence texts for both (and for libgha, bundled in atracdenc) are in media/licenses/ in the download. Corresponding
+source and the build script are in the Media-Source ZIP published next to the download
+(see packaging/media-tools.md).
+
+PSP runner and preprocessor: not part of this repository and not covered by its licence. UT2PSP
+downloads the unmodified v1.0.0 archive from its Game Jolt page on first use (the Intel Mac download
+also includes a copy); the source repository does not. Undertale is by Toby Fox and is never included; players supply their
+own copy. UT2PSP is an independent companion tool.
+
+Reference: PSMF container layout, https://github.com/TotalKommando/psp-media-toolkit
